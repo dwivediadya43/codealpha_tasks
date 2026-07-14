@@ -1,0 +1,28 @@
+# YOLOv8 Model Weights (Large binary files)
+*.pt
+
+# Outputs
+output/
+
+# Logs
+logs/
+*.log
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE specific settings
+.vscode/
+.idea/

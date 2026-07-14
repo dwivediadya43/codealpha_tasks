@@ -1,0 +1,30 @@
+# Configuration for Object Detection & Tracking
+
+model:
+  name: "yolov8l.pt"        # Use yolov8m.pt if CPU, yolov8l.pt if GPU
+  confidence: 0.35          # Reduces false positives
+  iou: 0.5                  # Better NMS balance
+  imgsz: 1280               # Higher input resolution
+  device: "auto"            # Auto-select CUDA if available
+  half: true                # FP16 on CUDA only
+  classes: null             # Detect all classes
+
+tracker:
+  type: "botsort"           # Better ID stability than ByteTrack in crowded scenes
+  persist: true
+
+visualization:
+  show_fps: true
+  show_timestamp: true
+  show_labels: true
+  show_confidence: true
+  show_ids: true
+  show_counts: true
+  show_model: true
+  show_resolution: true
+  show_device: true
+
+output:
+  save_video: false
+  fps: 30
+  csv_export: true

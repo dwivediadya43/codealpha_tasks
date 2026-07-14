@@ -1,0 +1,47 @@
+# --- Python Virtual Environments ---
+**/env/
+**/venv/
+**/.venv/
+venv/
+env/
+.venv/
+
+# --- Python Compiled Files & Cache ---
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Machine Learning Models & Weights ---
+# YOLOv8 models or general weights
+*.pt
+**/models/
+models/
+
+# --- Datasets (if applicable) ---
+# Excluding raw or large datasets except sample files
+
+# --- Logs & Run Outputs ---
+*.log
+**/logs/
+logs/
+**/output/
+output/
+
+# --- OS Metadata ---
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# --- IDE Files ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
